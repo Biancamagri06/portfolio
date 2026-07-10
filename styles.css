@@ -225,7 +225,7 @@ header {
     width: 300px;
     height: 300px;
     border-radius: 50%;
-    background: url('assets/profile.png') center/cover no-repeat;
+    background: url('assets/profil.jpg') center/cover no-repeat;
     overflow: hidden;
     animation: animate 6s ease-in-out infinite;
     box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
@@ -323,7 +323,8 @@ header {
 .project-image {
     height: 200px;
     /*background-color: #eee;*/
-    background-image: url('assets/project.png');
+    background-size: cover;
+    background-image: url('assets/projet.jpg');
     position: relative;
     overflow: hidden;
 }

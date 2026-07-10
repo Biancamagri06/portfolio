@@ -79,18 +79,32 @@ document.addEventListener('DOMContentLoaded', function() {
 
     const projects = [
         {
-            title: 'Site acessível',
-            description: 'Um site sobre o Tropicália, desenvolvido pela Alura, para o curso de Acessibilidade na Web.',
+            title: 'atvtoggle',
+            description: 'Um site para aprender a exemplificando a alternancia, desenvolvido por mim mesma.',
             technologies: ['HTML', 'CSS', 'JavaScript'],
-            liveLink: '#',
-            codeLink: '#'
+            liveLink: 'https://biancamagri06.github.io/atvtoggle/',
+            codeLink: 'https://github.com/Biancamagri06/atvtoggle'
         },
         {
-            title: 'Site do portfólio',
-            description: 'Esse site de portfólio, tendo o template sido desenvolvido por Sam Bispo, para as aulas de Back-end.',
+            title: 'triSegundo',
+            description: 'Um site para aprender a centralizar ao meio, desenvolvido  por mim mesma.',
             technologies: ['HTML', 'CSS', 'JavaScript'],
-            liveLink: '#',
-            codeLink: '#'
+            liveLink: 'https://biancamagri06.github.io/triSegundo/',
+            codeLink: 'https://github.com/Biancamagri06/triSegundo'
+        },
+        {
+            title: 'flexbox',
+            description: 'Um site com varios retangulos de varios tamanhos, e um de cada cor, desenvolvido por mim mesma.',
+            technologies: ['HTML', 'CSS', 'JavaScript'],
+            liveLink: 'https://biancamagri06.github.io/flexbox/',
+            codeLink: 'https://github.com/Biancamagri06/flexbox'
+        },
+        {
+            title: 'cardsToggle',
+            description: 'Um site, que altera imagens em apenas um clique, desenvolvido por mim mesma.',
+            technologies: ['HTML', 'CSS', 'JavaScript'],
+            liveLink: 'https://biancamagri06.github.io/cardsToggle/',
+            codeLink: 'https://github.com/Biancamagri06/cardsToggle'
         }
     ];
 
